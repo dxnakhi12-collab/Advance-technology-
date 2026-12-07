@@ -1,0 +1,12 @@
+update products set image_url = '/products/elitebook.jpg' where slug = 'hp-elitebook-840-g8';
+update products set image_url = '/products/latitude.jpg' where slug = 'dell-latitude-5420';
+update products set image_url = '/products/thinkpad.jpg' where slug = 'lenovo-thinkpad-t14-g2';
+update products set image_url = '/products/macbook.jpg' where slug = 'macbook-air-m2-8-256';
+update products set image_url = '/products/tuf.jpg' where slug = 'asus-tuf-f15-i5-rtx2050';
+update products set image_url = '/products/aspire.jpg' where slug = 'acer-aspire-5-i5-12th';
+update products set image_url = '/products/pavilion.jpg' where slug = 'hp-pavilion-15-ryzen5';
+update products set image_url = '/products/xps.jpg' where slug = 'dell-xps-13-9310';
+update products set image_url = '/products/backpack.jpg' where slug = 'laptop-backpack-15-6';
+update products set image_url = '/products/ssd.jpg' where slug = 'wd-sn570-512gb-nvme';
+update products set image_url = '/products/mouse.jpg' where slug = 'wireless-mouse-silent';
+update products set image_url = '/products/ram.jpg' where slug = 'kingston-16gb-ddr4-3200';

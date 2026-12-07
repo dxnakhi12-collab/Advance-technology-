@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f4f1ea;
+  --color-surface: #fffcf8;
+  --color-fg: #15201c;
+  --color-muted: #5c6e66;
+  --color-primary: #0b8a5a;
+  --color-primary-fg: #f4fbf7;
+  --color-primary-dark: #086b46;
+  --color-primary-soft: #e7f5ee;
+  --color-border: #e0d9ce;
+  --color-danger: #b42318;
+  --color-warn: #9a6700;
+  --color-sold: #6b7280;
+  --color-ink: #12211b;
+  --color-ink-fg: #f4fbf7;
+  --color-ink-muted: #b7c9c0;
+
+  --font-sans: "Plus Jakarta Sans", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --font-bn: "Hind Siliguri", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.125rem;
+  --radius-2xl: 1.5rem;
+
+  --shadow-card:
+    0px 0px 0px 1px rgba(21, 32, 28, 0.06),
+    0px 1px 2px -1px rgba(21, 32, 28, 0.06),
+    0px 2px 4px 0px rgba(21, 32, 28, 0.04);
+  --shadow-card-hover:
+    0px 0px 0px 1px rgba(21, 32, 28, 0.08),
+    0px 10px 24px -10px rgba(21, 32, 28, 0.16);
+  --shadow-header: 0 1px 0 rgba(21, 32, 28, 0.06), 0 8px 24px -16px rgba(21, 32, 28, 0.18);
+  --shadow-pop:
+    0px 0px 0px 1px rgba(21, 32, 28, 0.08),
+    0px 16px 40px -16px rgba(21, 32, 28, 0.28);
+
+  --ease-out-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html[lang="bn"] body {
+    font-family: var(--font-bn);
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    min-height: 100dvh;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

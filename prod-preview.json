@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Advance Technology Gazipur",
+      "hasCanvas": false,
+      "bodyTextLen": 3205,
+      "bodyTextHash": "4f7224f0cd8d0ee14662d7b416840948b1272873aa1e2a927d3a0eea2bd4a870",
+      "bodyTextPrefix": "ATG Advance Technology Gazipur গাজীপুরে ল্যাপটপ, গেমিং, অ্যাকসেস",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/prod-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Advance Technology Gazipur",
+      "hasCanvas": false,
+      "bodyTextLen": 3092,
+      "bodyTextHash": "6029c134b7eb11f56980ba90504ef1645b1198ee949ef3a9e708bf1bc534d379",
+      "bodyTextPrefix": "ATG EN ATG · জয়দেবপুর, গাজীপুর গাজীপুরের বিশ্বস্ত ল্যাপটপ শপ গা",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/prod-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/prod-preview.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
